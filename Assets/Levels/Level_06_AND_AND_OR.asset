@@ -1,0 +1,29 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: b475a9178ba906440997382f3116eb6c, type: 3}
+  m_Name: Level_06_AND_AND_OR
+  m_EditorClassIdentifier: Assembly-CSharp::LevelData
+  levelName: AND-AND-OR
+  description: Four inputs, all set to 1. Build the circuit that gives this result
+    using two ANDs and one OR.
+  successMessage: "Amazing! You mastered multi\u2011gate circuits."
+  requiredCardNames:
+  - Input_zero_card
+  - Input_one_card
+  - Input_one_card_2
+  - Input_one_card_3
+  - AND_card
+  - AND_card_2
+  - OR_card
+  - Output_card
+  hint: Group the four inputs into two pairs (A&B and C&D). Feed each pair into an
+    AND gate. Then feed both AND outputs into an OR gate.

@@ -1,0 +1,82 @@
+# ====================================================================
+# LARGE FILES & BUILD ARCHIVES (Fixes GitHub 100MB Limit)
+# ====================================================================
+*.zip
+*.tar
+*.tgz
+*.gz
+*.7z
+*.rar
+
+# ====================================================================
+# Unity Generated
+# ====================================================================
+[Ll]ibrary/
+[Tt]emp/
+[Oo]bj/
+[Bb]uild/
+[Bb]uilds/
+[Ll]ogs/
+[Uu]ser[Ss]ettings/
+[Cc]rashes/
+
+# ====================================================================
+# Visual Studio / Rider / VS Code
+# ====================================================================
+.vs/
+.vscode/
+*.csproj
+*.unityproj
+*.sln
+*.suo
+*.user
+*.userprefs
+*.pidb
+*.booproj
+*.svd
+*.pdb
+*.mdb
+*.opendb
+*.VC.db
+
+# JetBrains Rider
+.idea/
+*.sln.iml
+
+# ====================================================================
+# OS Generated
+# ====================================================================
+.DS_Store
+.AppleDouble
+.LSOverride
+._*
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+
+# ====================================================================
+# Platform Builds
+# ====================================================================
+[Aa]ndroid/[Bb]uild/
+[Aa]ndroid/[Ll]ibs/
+[Aa]ndroid/[Kk]eystore/
+[Ii]os/
+[Ii]Phone/
+*.xcodeproj
+*.xcworkspace
+Podfile.lock
+Pods/
+
+# ====================================================================
+# Unity Specifics
+# ====================================================================
+*.unitypackage
+VuforiaConfiguration.asset
+[Pp]ackages/
+Assets/AssetStoreTools*
+
+# Memory dumps & Backups
+*.mem
+*.dump
+*.bak
+*.tmp

@@ -1,0 +1,25 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: b475a9178ba906440997382f3116eb6c, type: 3}
+  m_Name: Level_04_AND_OR_Chain
+  m_EditorClassIdentifier: Assembly-CSharp::LevelData
+  levelName: AND-OR Chain
+  description: With three inputs all set to 1, the output must be 1.
+  successMessage: Well done! You combined AND and OR correctly.
+  requiredCardNames:
+  - Input_zero_card
+  - Input_one_card
+  - Input_one_card_2
+  - AND_card
+  - OR_card
+  - Output_card
+  hint: First compute (A AND B) using an AND gate, then OR that result with C.
